@@ -156,11 +156,12 @@ If creating an app for macOS, serial permissions are required. Enable this by ad
 
 ## Development
 
-To get started you need to initialize the `libserialport` submodule with:
+The native libserialport sources are vendored in `src/libserialport`.
 
-```bash
-git submodule update --init --recursive
-```
+Upstream: https://github.com/jakobkordez/libserialport
+Revision: 63e68c82dc506960a0110f9ad921eab7e3f3cd37
+
+No Git submodule initialization is required.
 
 The native code is compiled at build time by the Dart/Flutter code-assets build
 hook in `hook/build.dart`, which uses `package:native_toolchain_c` to build
