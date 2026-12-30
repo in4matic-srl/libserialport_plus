@@ -1,0 +1,2 @@
+# The test files share the same serial ports, so they can't run in parallel.
+concurrency: 1

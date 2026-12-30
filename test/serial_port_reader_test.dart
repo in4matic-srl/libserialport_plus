@@ -4,8 +4,8 @@ import 'package:test/test.dart';
 import 'package:libserialport_plus/libserialport_plus.dart';
 
 // Set these to the names of your null-modem serial ports.
-const String firstPort = 'CNCA0';
-const String secondPort = 'CNCB0';
+const String firstPort = 'COM3';
+const String secondPort = 'COM4';
 
 void main() {
   test('Basic test', () async {
