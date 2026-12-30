@@ -11,4 +11,5 @@ export 'src/libserialport_bindings.g.dart'
         SerialPortDsr,
         SerialPortXonXoff,
         SerialPortFlowControl,
-        SerialPortTransport;
+        SerialPortTransport,
+        SerialPortSignal;

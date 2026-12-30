@@ -298,4 +298,15 @@ class SerialPort extends Equatable implements Finalizable {
 
   @override
   List<Object?> get props => [_port];
+
+  /// Returns the current state of the serial port's control signals as a
+  /// bitmask.
+  ///
+  /// The bitmask can be interpreted using the [SerialPortCts], [SerialPortDsr],
+  /// [SerialPortRts], and [SerialPortDtr] enums.
+  int getSignals() => using((arena) {
+    final mask = arena<UnsignedInt>();
+    assertReturn(sp.getSignals(_port, mask));
+    return mask.value;
+  });
 }
